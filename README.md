@@ -5,6 +5,7 @@ Here I have projects ranging from React/TypeScript, C algorithm visualisations t
 Currently working on a research paper on Natural gas term structure.
 
 https://www.linkedin.com/in/juan-md/
+
 [Portfolio](https://portfolio-nine-tawny-mq8up6ws4c.vercel.app/)
 
 
